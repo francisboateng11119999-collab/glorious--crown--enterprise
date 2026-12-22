@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glorious Crown Enterprise | Fabric Softener in Kumasi</title>
+<meta name="description" content="Glorious Crown Enterprise sells quality fabric softener in Kumasi, Ghana. 2.5 litres for GH₵20. Order on WhatsApp.">
+<style>
+:root{--navy:#0b3a75;--blue:#1e6fd9;--sky:#e8f2ff;--white:#fff;--ink:#14263f;--gold:#f2b632}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--white);line-height:1.65}
+h1,h2,h3,.btn,nav a{font-family:"Trebuchet MS",Verdana,sans-serif}
+a{color:inherit}
+header{position:sticky;top:0;background:var(--white);border-bottom:1px solid #d6e4f7;z-index:5}
+.bar{max-width:1000px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.logo{font-family:"Trebuchet MS",sans-serif;font-weight:700;color:var(--navy);font-size:1.15rem;text-decoration:none}
+nav a{margin-left:18px;text-decoration:none;font-size:.95rem;color:var(--navy)}
+nav a:hover,nav a:focus{text-decoration:underline}
+.hero{background:linear-gradient(160deg,var(--navy),var(--blue));color:var(--white);padding:80px 20px 90px}
+.hero div{max-width:1000px;margin:auto}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;max-width:15ch}
+.hero p{max-width:46ch;margin:18px 0 28px;font-size:1.1rem}
+.btn{display:inline-block;padding:13px 26px;border-radius:6px;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
+.btn:hover,.btn:focus{background:#ffc94d}
+.btn.wa{background:#25a244;color:var(--white)}
+.btn.wa:hover,.btn.wa:focus{background:#1d8738}
+section{padding:64px 20px}
+.wrap{max-width:1000px;margin:auto}
+h2{color:var(--navy);font-size:1.8rem;margin-bottom:20px}
+.alt{background:var(--sky)}
+.product{display:flex;gap:32px;align-items:center;flex-wrap:wrap;background:var(--white);border:2px solid var(--blue);border-radius:10px;padding:28px;max-width:640px}
+.bottle{width:120px;height:190px;border-radius:16px 16px 12px 12px;background:linear-gradient(180deg,var(--blue),var(--navy));position:relative;flex:none}
+.bottle::before{content:"";position:absolute;top:-22px;left:38px;width:44px;height:26px;background:var(--gold);border-radius:6px 6px 0 0}
+.bottle::after{content:"Glorious Crown";position:absolute;left:10px;right:10px;top:70px;background:var(--white);color:var(--navy);font:700 .8rem "Trebuchet MS",sans-serif;text-align:center;padding:10px 0;border-radius:4px}
+.product h3{font-size:1.3rem;color:var(--navy)}
+.price{font-size:1.8rem;font-weight:700;color:var(--blue);margin:6px 0 14px;font-family:"Trebuchet MS",sans-serif}
+.contact li{list-style:none;margin:10px 0}
+.contact strong{display:inline-block;min-width:90px}
+footer{background:var(--navy);color:var(--white);text-align:center;padding:26px 20px;font-size:.95rem}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-width:520px){nav a{margin:0 12px 0 0}.hero{padding:56px 20px 64px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="logo" href="#home">Glorious Crown Enterprise</a>
+    <nav>
+      <a href="#products">Product</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div>
+      <h1>Soft, fresh clothes every wash</h1>
+      <p>Glorious Crown Enterprise supplies quality fabric softener to homes and businesses in Kumasi.</p>
+      <a class="btn wa" id="orderTop" href="#">Order on WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <h2>Our product</h2>
+      <div class="product">
+        <div class="bottle" role="img" aria-label="Bottle of Glorious Crown fabric softener"></div>
+        <div>
+          <h3>Glorious Crown Fabric Softener</h3>
+          <p>2.5 litres</p>
+          <p class="price">GH₵ 20</p>
+          <a class="btn wa" id="orderProduct" href="#">Order this product</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="wrap">
+      <h2>About us</h2>
+      <p style="max-width:60ch">Glorious Crown Enterprise is based in Kumasi, Ghana. We sell fabric softener that leaves clothes soft and smelling fresh after washing. Call or message us to place an order.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact us</h2>
+      <ul class="contact">
+        <li><strong>Phone:</strong> <a href="tel:+233538019275">0538019275</a></li>
+        <li><strong>WhatsApp:</strong> <a href="https://wa.me/233538019275">0538019275</a></li>
+        <li><strong>Email:</strong> <a href="mailto:sarpongobed813@gmail.com">sarpongobed813@gmail.com</a></li>
+        <li><strong>Location:</strong> Kumasi, Ashanti Region, Ghana</li>
+      </ul>
+      <p style="margin-top:22px"><a class="btn wa" id="orderBottom" href="#">Order on WhatsApp</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; <span id="year">2026</span> Glorious Crown Enterprise, Kumasi, Ghana</footer>
+
+<script>
+var msg = encodeURIComponent("Hello Glorious Crown Enterprise, I would like to order the 2.5 litre fabric softener.");
+var link = "https://wa.me/233538019275?text=" + msg;
+["orderTop","orderProduct","orderBottom"].forEach(function(id){
+  var el = document.getElementById(id);
+  if (el) el.href = link;
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
